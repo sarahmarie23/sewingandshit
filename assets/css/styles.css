@@ -1277,6 +1277,20 @@ footer p {
     color: #d6c6ff;
 }
 
+/* Expandable spoiler sections */
+.post-body details {
+    margin: 1.5rem 0;
+}
+
+.post-body details summary {
+    cursor: pointer;
+    color: #d6c6ff;
+    font-weight: 600;
+}
+
+.post-body details[open] summary {
+    margin-bottom: 0.75rem;
+}
 
 /* Responsive side-by-side blog images */
 .post-body .photo-pair {
@@ -1478,4 +1492,25 @@ footer p {
     background: #444;
     color: #ff58b3;
   }
+
+}
+
+.post-body .youtube-embed {
+    position: relative;
+    width: 100%;
+    max-width: 850px;
+    padding-bottom: 56.25%;
+    height: 0;
+    margin: 2rem auto;
+    overflow: hidden;
+    border-radius: 8px;
+}
+
+.post-body .youtube-embed iframe {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100% !important;
+    height: 100% !important;
+    border: 0;
 }
