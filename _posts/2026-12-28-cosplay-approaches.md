@@ -6,7 +6,7 @@ categories: blog
 tags: [cosplay, community, foam]
 ---
 
-Recently, I had a friend come over to work on her cosplay for MAGFest. We originally met at the World of Warcraft meetup I hosted at ECCC. She also came to my PAX meetup, and since then we've hung out at karaoke and played WoW together a little.
+Recently, I had a friend come over to work on her cosplay for MAGFest. We originally met at the Blizzard meetup I hosted at ECCC. She also came to my PAX meetup, and since then we've hung out at karaoke and played WoW together a little.
 
 She's cosplaying the witch from Witchspire's promotional artwork and wanted some help making the hat out of EVA foam, something she'd never worked with before. When she reached out to me, of course I said yes!
 
